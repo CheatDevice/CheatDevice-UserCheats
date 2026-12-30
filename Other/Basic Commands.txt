@@ -11,7 +11,7 @@ Commands: (case sensitive)
   #off
   // comments
   setchar(startaddress, intvalue, ...);
-  sethex(startaddress, hexintvalue, ...;
+  sethex(startaddress, hexintvalue, ...);
   setshort(startaddress, intvalue, ...);
   setint(startaddress, intvalue, ...);
   setfloat(startaddress, floatvalue, ...);
